@@ -1,0 +1,34 @@
+How to install Kafka using Docker & Docker Compose in any Operating System | Windows | MacOS | Linux
+https://www.youtube.com/watch?v=2pBxoal7DY4
+
+
+Github Code: https://bit.ly/3ghkRKl
+
+
+# docker --version
+# docker-compose --version
+
+C:\Users\Desire\Documents\GenAI_&_MLOps\MLOps-Codes\kafka-learn>
+# docker-compose -f docker-compose.yml up -d
+
+# docker images
+
+
+google research "install kafka using docker compose example dockerfile"
+https://www.google.com/search?q=install+kafka+using+docker+compose+example+dockerfile&oq=install+kafka+using+docker+compose+example&gs_lcrp=EgZjaHJvbWUqBwgDECEYoAEyBggAEEUYOTIHCAEQIRigATIHCAIQIRigATIHCAMQIRigATIHCAQQIRigAdIBCjQxNTUyajBqMTWoAgiwAgHxBdZrZTuChRCc8QXWa2U7goUQnA&sourceid=chrome&ie=UTF-8
+
+
+
+
+# Install Kafka
+pip3 install kafka-python kafka-python-ng
+
+# Create Topic
+docker exec <container_name> kafka-topics \
+  --create \
+  --topic sample-topic \
+  --bootstrap-server localhost:9092 \
+  --partitions 1 \
+  --replication-factor 1
+
+# Create Producer and Consumer

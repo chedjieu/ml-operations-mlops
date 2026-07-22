@@ -1,0 +1,26 @@
+version: "3"
+services:
+  # Zookeeper service
+  zookeeper:
+    image: 'bitnami/zookeeper:latest'
+    container_name: zookeeper
+    ports:
+      - '2181:2181'
+    environment:
+      - ALLOW_ANONYMOUS_LOGIN=yes    
+  # Kafka service
+  kafka:
+    image: 'bitnami/kafka:latest'
+    container_name: kakfa
+    ports:
+      - '9092:9092' # Kafka port exposed to the host port
+    environment:
+      - KAFKA_BROKER_ID=1
+      # Kafka advertised listeners
+      - KAFKA_LISTENERS=PLAINTEXT://:9092
+      - KAFKA_ADVERTISED_LISTENERS=PLAINTEXT://127.0.0.1:9092
+      # Zookeeper connection zookeeper service name and port
+      - KAFKA_ZOOKEEPER_CONNECT=zookeeper:2181
+      - ALLOW_PLAINTEXT_LISTENER=yes
+    depends_on:
+      - zookeeper 
